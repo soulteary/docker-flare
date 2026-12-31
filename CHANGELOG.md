@@ -4,6 +4,8 @@
 
 ## 目录
 
+* [0.7.0](#070---2027-01-01)
+
 * [0.6.13](#0613---2026-11-02)
 
 * [0.6.11](#0611---2026-10-28)
@@ -269,6 +271,10 @@
 - [优化] 添加了搜索返回功能。 https://github.com/soulteary/docker-flare/issues/10 （感谢 @eallion 建议）
 - [优化] 简单调整了移动端展示，下一步计划先开放模版和自定义主题。 https://github.com/soulteary/docker-flare/issues/6 （感谢 @flashliao 建议）
 - [新增] 为容器镜像添加了 `latest` 标签。 https://github.com/soulteary/docker-flare/issues/8 https://github.com/soulteary/docker-flare/issues/7 （感谢 @viticis @eallion 建议）
+
+## 0.7.0 - 2027-01-01
+
+* 更新四组 Compose 示例的 Flare 镜像。详见[升级说明](docs/upgrade-0.7.0.md)。
 
 ## 0.2.7 - 2022-02-17
 
